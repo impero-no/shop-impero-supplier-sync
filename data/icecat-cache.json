@@ -14241,20 +14241,24 @@
       }
     },
     "ean:885981815917": {
-      "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:08:51.365Z"
+      "status": "matched",
+      "lastCheckedAt": "2026-12-01T11:57:18.341Z",
+      "name": "HP Z2 G1i Mini Intel Core Ultra 7 32GB 512GB RTX 2000 BW",
+      "specs": {},
+      "nameSource": "dustin",
+      "imageUrl": "https://cf-images.dustin.eu/cdn-cgi/image/format=auto,quality=75,width=500,fit=contain/image/d2000010011570924/hp-z2-g1i-mini-intel-core-ultra-7-32gb-512gb-rtx-2000-bw.png"
     },
     "ean:195122785321": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:08:55.993Z"
+      "lastCheckedAt": "2026-12-01T11:57:23.182Z"
     },
     "ean:5054444750095": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:01.984Z"
+      "lastCheckedAt": "2026-12-01T11:57:27.909Z"
     },
     "ean:5054444818023": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:07.483Z"
+      "lastCheckedAt": "2026-12-01T11:57:31.878Z"
     },
     "mpn:lenovo|zg38c07934": {
       "status": "not_found",
@@ -14266,75 +14270,75 @@
     },
     "ean:5099206126374": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:12.697Z"
+      "lastCheckedAt": "2026-12-01T11:57:37.533Z"
     },
     "ean:5099206028845": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:17.633Z"
+      "lastCheckedAt": "2026-12-01T11:57:42.716Z"
     },
     "ean:199274078188": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:21.530Z"
+      "lastCheckedAt": "2026-12-01T11:57:47.074Z"
     },
     "ean:5099206028852": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:25.143Z"
+      "lastCheckedAt": "2026-12-01T11:57:52.314Z"
     },
     "mpn:hp|4y5y9av_46723968_53228410": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:28.070Z"
+      "lastCheckedAt": "2026-12-01T11:57:58.054Z"
     },
     "mpn:lenovo|5ms1q40725": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:31.174Z"
+      "lastCheckedAt": "2026-12-01T11:58:01.532Z"
     },
     "mpn:lenovo|40emtd1022": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:34.314Z"
+      "lastCheckedAt": "2026-12-01T11:58:04.662Z"
     },
     "mpn:lenovo|4ze1n44993": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:37.076Z"
+      "lastCheckedAt": "2026-12-01T11:58:08.974Z"
     },
     "ean:5099206108783": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:40.732Z"
+      "lastCheckedAt": "2026-12-01T11:58:13.451Z"
     },
     "mpn:lenovo|4x91w44833": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:44.511Z"
+      "lastCheckedAt": "2026-12-01T11:58:17.411Z"
     },
     "mpn:lenovo|4z11u45359": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:47.282Z"
+      "lastCheckedAt": "2026-12-01T11:58:21.286Z"
     },
     "ean:5099206126398": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:51.289Z"
+      "lastCheckedAt": "2026-12-01T11:58:30.457Z"
     },
     "ean:199764527783": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:55.378Z"
+      "lastCheckedAt": "2026-12-01T11:58:35.672Z"
     },
     "ean:0196802990493": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:09:59.398Z"
+      "lastCheckedAt": "2026-12-01T11:58:40.421Z"
     },
     "ean:5099206133532": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:03.841Z"
+      "lastCheckedAt": "2026-12-01T11:58:44.151Z"
     },
     "ean:190780958629": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:10.400Z"
+      "lastCheckedAt": "2026-12-01T11:58:53.757Z"
     },
     "mpn:lenovo|4x21u95406": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:13.550Z"
+      "lastCheckedAt": "2026-12-01T11:58:57.502Z"
     },
     "mpn:lenovo|4z11u45354": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:16.422Z"
+      "lastCheckedAt": "2026-12-01T11:59:00.485Z"
     },
     "mpn:lenovo|4x51u68442": {
       "status": "matched",
@@ -14346,11 +14350,11 @@
     },
     "ean:199642472037": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:27.894Z"
+      "lastCheckedAt": "2026-12-01T11:59:05.553Z"
     },
     "ean:199275109690": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:20.964Z"
+      "lastCheckedAt": "2026-12-01T11:59:10.428Z"
     },
     "ean:0199276050922": {
       "status": "matched",
@@ -14371,55 +14375,55 @@
     },
     "ean:195697114533": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:33.224Z"
+      "lastCheckedAt": "2026-12-01T11:59:15.397Z"
     },
     "ean:5099206124790": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:36.693Z"
+      "lastCheckedAt": "2026-12-01T11:59:19.194Z"
     },
     "mpn:lenovo|4z11p90575": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:39.528Z"
+      "lastCheckedAt": "2026-12-01T11:59:22.106Z"
     },
     "ean:5054444668802": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:50.672Z"
+      "lastCheckedAt": "2026-12-01T11:59:33.783Z"
     },
     "ean:0199276048684": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:43.839Z"
+      "lastCheckedAt": "2026-12-01T11:59:26.323Z"
     },
     "mpn:logitech|960-001421": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:53.413Z"
+      "lastCheckedAt": "2026-12-01T11:59:29.286Z"
     },
     "mpn:lenovo|4y41s04683": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:56.235Z"
+      "lastCheckedAt": "2026-12-01T11:59:36.747Z"
     },
     "mpn:lenovo|4z71q38933": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:10:59.483Z"
+      "lastCheckedAt": "2026-12-01T11:59:40.100Z"
     },
     "mpn:lenovo|4z11u45360": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:11:02.178Z"
+      "lastCheckedAt": "2026-12-01T11:59:43.592Z"
     },
     "ean:0195235918623": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:11:07.030Z"
+      "lastCheckedAt": "2026-12-01T11:59:49.032Z"
     },
     "mpn:lenovo|4zf0w90174": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:11:10.728Z"
+      "lastCheckedAt": "2026-12-01T11:59:52.184Z"
     },
     "ean:881767972959": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:11:14.784Z"
+      "lastCheckedAt": "2026-12-01T11:59:57.377Z"
     },
     "ean:889899841716": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:11:18.942Z"
+      "lastCheckedAt": "2026-12-01T12:00:03.644Z"
     },
     "ean:199251082740": {
       "status": "matched",
@@ -14431,19 +14435,19 @@
     },
     "ean:197961567137": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:11:32.083Z"
+      "lastCheckedAt": "2026-12-01T12:00:14.860Z"
     },
     "ean:5099206113282": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:11:36.423Z"
+      "lastCheckedAt": "2026-12-01T12:00:08.378Z"
     },
     "ean:197532953697": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:11:41.279Z"
+      "lastCheckedAt": "2026-12-01T12:00:19.432Z"
     },
     "mpn:logitech|910-006867": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:11:44.061Z"
+      "lastCheckedAt": "2026-12-01T12:00:41.479Z"
     },
     "mpn:logitech|960-001809": {
       "status": "matched",
@@ -14455,11 +14459,11 @@
     },
     "mpn:lenovo|5ms1q40721": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:11:48.113Z"
+      "lastCheckedAt": "2026-12-01T12:00:22.567Z"
     },
     "ean:197029403384": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:11:52.557Z"
+      "lastCheckedAt": "2026-12-01T12:00:27.298Z"
     },
     "ean:195892147855": {
       "status": "matched",
@@ -14471,7 +14475,7 @@
     },
     "ean:198122010998": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:11:58.718Z"
+      "lastCheckedAt": "2026-12-01T12:00:37.607Z"
     },
     "ean:195892150039": {
       "status": "matched",
@@ -14483,79 +14487,79 @@
     },
     "mpn:hp|ax8q2av_46723968_53994795": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:12:02.618Z"
+      "lastCheckedAt": "2026-12-01T12:00:44.767Z"
     },
     "ean:5099206124783": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:12:06.639Z"
+      "lastCheckedAt": "2026-12-01T12:00:49.225Z"
     },
     "ean:190781769323": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:12:13.236Z"
+      "lastCheckedAt": "2026-12-01T12:00:55.927Z"
     },
     "ean:888440596549": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:12:18.185Z"
+      "lastCheckedAt": "2026-12-01T12:01:03.436Z"
     },
     "mpn:lenovo|40emtd9041": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:12:22.156Z"
+      "lastCheckedAt": "2026-12-01T12:01:09.271Z"
     },
     "ean:5099206111615": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:12:26.762Z"
+      "lastCheckedAt": "2026-12-01T12:01:13.534Z"
     },
     "ean:5054444670010": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:12:31.449Z"
+      "lastCheckedAt": "2026-12-01T12:01:18.179Z"
     },
     "ean:5054444613178": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:12:37.826Z"
+      "lastCheckedAt": "2026-12-01T12:01:25.533Z"
     },
     "ean:085896543763": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:12:42.075Z"
+      "lastCheckedAt": "2026-12-01T12:01:30.581Z"
     },
     "ean:085896001416": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:12:46.985Z"
+      "lastCheckedAt": "2026-12-01T12:01:35.575Z"
     },
     "ean:5099206062863": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:12:51.618Z"
+      "lastCheckedAt": "2026-12-01T12:01:39.298Z"
     },
     "ean:5054444662381": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:12:55.373Z"
+      "lastCheckedAt": "2026-12-01T12:01:43.745Z"
     },
     "ean:889899841747": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:12:58.835Z"
+      "lastCheckedAt": "2026-12-01T12:01:48.189Z"
     },
     "ean:885981813876": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:13:02.838Z"
+      "lastCheckedAt": "2026-12-01T12:01:54.307Z"
     },
     "ean:5099206110441": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:13:07.193Z"
+      "lastCheckedAt": "2026-12-01T12:01:58.645Z"
     },
     "ean:5714708000303": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:13:10.971Z"
+      "lastCheckedAt": "2026-12-01T12:02:21.193Z"
     },
     "ean:195713534543": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:13:14.958Z"
+      "lastCheckedAt": "2026-12-01T12:02:03.342Z"
     },
     "ean:5099206128316": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:13:20.919Z"
+      "lastCheckedAt": "2026-12-01T12:02:08.592Z"
     },
     "ean:198415920003": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:13:25.804Z"
+      "lastCheckedAt": "2026-12-01T12:02:13.952Z"
     },
     "mpn:logitech|960-001777": {
       "status": "not_found",
@@ -14563,67 +14567,67 @@
     },
     "ean:199485759920": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:13:29.898Z"
+      "lastCheckedAt": "2026-12-01T12:02:25.986Z"
     },
     "mpn:lenovo|4z11u45358": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:13:33.048Z"
+      "lastCheckedAt": "2026-12-01T12:02:29.206Z"
     },
     "ean:199272334200": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:13:37.997Z"
+      "lastCheckedAt": "2026-12-01T12:02:36.288Z"
     },
     "ean:197961473919": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:13:43.368Z"
+      "lastCheckedAt": "2026-12-01T12:02:41.238Z"
     },
     "mpn:lenovo|4z11u45356": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:13:47.702Z"
+      "lastCheckedAt": "2026-12-01T12:02:45.482Z"
     },
     "mpn:lenovo|4zp1p31361": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:13:51.588Z"
+      "lastCheckedAt": "2026-12-01T12:02:48.574Z"
     },
     "ean:5099206028838": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:14:00.242Z"
+      "lastCheckedAt": "2026-12-01T12:02:56.823Z"
     },
     "ean:881767973062": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:14:06.558Z"
+      "lastCheckedAt": "2026-12-01T12:03:08.363Z"
     },
     "ean:5099206111622": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:13:56.080Z"
+      "lastCheckedAt": "2026-12-01T12:02:52.899Z"
     },
     "ean:5054444662879": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:14:10.872Z"
+      "lastCheckedAt": "2026-12-01T12:03:13.323Z"
     },
     "mpn:lenovo|4z21s95627": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:14:13.851Z"
+      "lastCheckedAt": "2026-12-01T12:03:16.488Z"
     },
     "mpn:lenovo|4zd1s08013": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:14:16.845Z"
+      "lastCheckedAt": "2026-12-01T12:03:20.519Z"
     },
     "ean:0199276045058": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:14:22.856Z"
+      "lastCheckedAt": "2026-12-01T12:03:24.635Z"
     },
     "ean:5099206110410": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:14:27.402Z"
+      "lastCheckedAt": "2026-12-01T12:03:28.681Z"
     },
     "mpn:lenovo|4xc1r69219": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:14:37.067Z"
+      "lastCheckedAt": "2026-12-01T12:03:37.346Z"
     },
     "ean:5099206111059": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:14:33.324Z"
+      "lastCheckedAt": "2026-12-01T12:03:33.417Z"
     },
     "mpn:lenovo|4z71r63529": {
       "status": "not_found",
@@ -14631,11 +14635,11 @@
     },
     "ean:5099206128323": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:14:46.835Z"
+      "lastCheckedAt": "2026-12-01T12:03:41.310Z"
     },
     "ean:5054444729572": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:14:51.333Z"
+      "lastCheckedAt": "2026-12-01T12:03:45.964Z"
     },
     "mpn:lenovo|40cnaaaaeu": {
       "status": "matched",
@@ -14649,11 +14653,11 @@
     },
     "mpn:lenovo|4z11t61125": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:14:54.703Z"
+      "lastCheckedAt": "2026-12-01T12:03:49.229Z"
     },
     "ean:198157525474": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:00.318Z"
+      "lastCheckedAt": "2026-12-01T12:03:54.420Z"
     },
     "mpn:lenovo|4xh1s19779": {
       "status": "matched",
@@ -14665,35 +14669,35 @@
     },
     "mpn:lenovo|4z11s38692": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:03.348Z"
+      "lastCheckedAt": "2026-12-01T12:03:58.475Z"
     },
     "ean:197497088663": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:07.999Z"
+      "lastCheckedAt": "2026-12-01T12:04:02.678Z"
     },
     "mpn:lenovo|4z11t60894": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:11.246Z"
+      "lastCheckedAt": "2026-12-01T12:04:06.523Z"
     },
     "mpn:lenovo|4y41v37363": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:14.559Z"
+      "lastCheckedAt": "2026-12-01T12:04:26.282Z"
     },
     "ean:199764117816": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:23.080Z"
+      "lastCheckedAt": "2026-12-01T12:04:17.296Z"
     },
     "ean:885981813036": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:18.853Z"
+      "lastCheckedAt": "2026-12-01T12:04:11.736Z"
     },
     "mpn:hp|5h114ea#abn": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:26.796Z"
+      "lastCheckedAt": "2026-12-01T12:04:22.113Z"
     },
     "mpn:lenovo|4z71q38934": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:29.650Z"
+      "lastCheckedAt": "2026-12-01T12:04:30.419Z"
     },
     "mpn:lenovo|4x61v47614": {
       "status": "matched",
@@ -14708,27 +14712,27 @@
     },
     "ean:889899841730": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:36.597Z"
+      "lastCheckedAt": "2026-12-01T12:04:37.967Z"
     },
     "mpn:lenovo|4z11t61123": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:39.532Z"
+      "lastCheckedAt": "2026-12-01T12:04:58.795Z"
     },
     "ean:5099206108776": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:43.490Z"
+      "lastCheckedAt": "2026-12-01T12:04:42.562Z"
     },
     "ean:199251670916": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:47.997Z"
+      "lastCheckedAt": "2026-12-01T12:04:47.384Z"
     },
     "ean:5054444715520": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:51.669Z"
+      "lastCheckedAt": "2026-12-01T12:04:52.186Z"
     },
     "mpn:lenovo|5ms1q40723": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:54.449Z"
+      "lastCheckedAt": "2026-12-01T12:04:55.235Z"
     },
     "mpn:lenovo|4xh1w65149": {
       "status": "matched",
@@ -14757,23 +14761,23 @@
     },
     "mpn:lenovo|5ms1q40720": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:15:57.212Z"
+      "lastCheckedAt": "2026-12-01T12:05:02.063Z"
     },
     "mpn:lenovo|4z71r34351": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:00.686Z"
+      "lastCheckedAt": "2026-12-01T12:05:06.731Z"
     },
     "ean:5054444707778": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:05.384Z"
+      "lastCheckedAt": "2026-12-01T12:05:11.602Z"
     },
     "mpn:logitech|910-006812": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:08.748Z"
+      "lastCheckedAt": "2026-12-01T12:05:15.429Z"
     },
     "mpn:hp|523s5ea#uuw": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:11.993Z"
+      "lastCheckedAt": "2026-12-01T12:05:18.892Z"
     },
     "ean:5099206137370": {
       "status": "matched",
@@ -14785,7 +14789,7 @@
     },
     "mpn:lenovo|4z21s10542": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:14.755Z"
+      "lastCheckedAt": "2026-12-01T12:05:24.339Z"
     },
     "ean:0199274964627": {
       "status": "matched",
@@ -14800,135 +14804,150 @@
     },
     "ean:196118166759": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:19.637Z"
+      "lastCheckedAt": "2026-12-01T12:05:29.007Z"
     },
     "mpn:lenovo|4z11p90577": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:23.384Z"
+      "lastCheckedAt": "2026-12-01T12:05:32.163Z"
     },
     "ean:5099206029347": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:27.534Z"
+      "lastCheckedAt": "2026-12-01T12:05:37.129Z"
     },
     "ean:5099206126381": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:35.177Z"
+      "lastCheckedAt": "2026-12-01T12:05:40.882Z"
     },
     "ean:195892117230": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:39.913Z"
+      "lastCheckedAt": "2026-12-01T12:05:45.711Z"
     },
     "ean:195892133087": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:44.389Z"
+      "lastCheckedAt": "2026-12-01T12:05:50.539Z"
     },
     "mpn:logitech|920-011612": {
-      "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:30.310Z"
+      "status": "matched",
+      "lastCheckedAt": "2026-12-01T12:05:52.814Z",
+      "name": "Logitech MX Keys S bundle (graphite)",
+      "specs": {},
+      "nameSource": "komplett",
+      "imageUrl": [
+        "https://www.komplett.no/product-media/b2c/en-us/1200/1246067.jpg",
+        "https://www.komplett.no/product-media/b2c/en-us/1200/1246067_1.jpg",
+        "https://www.komplett.no/product-media/b2c/en-us/1200/1246067_2.jpg",
+        "https://www.komplett.no/product-media/b2c/en-us/1200/1246067_3.jpg",
+        "https://www.komplett.no/product-media/b2c/en-us/1200/1246067_4.jpg",
+        "https://www.komplett.no/product-media/b2c/en-us/1200/1246067_5.jpg",
+        "https://www.komplett.no/product-media/b2c/en-us/1200/1246067_6.jpg",
+        "https://www.komplett.no/product-media/b2c/en-us/1200/1246067_7.jpg",
+        "https://www.komplett.no/product-media/b2c/en-us/1200/1246067_8.jpg",
+        "https://www.komplett.no/product-media/b2c/en-us/1200/1246067_9.jpg"
+      ]
     },
     "mpn:lenovo|4z11u45357": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:47.410Z"
+      "lastCheckedAt": "2026-12-01T12:05:56.284Z"
     },
     "mpn:lenovo|4z21s10543": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:50.179Z"
+      "lastCheckedAt": "2026-12-01T12:05:59.686Z"
     },
     "ean:5099206126404": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:05.898Z"
+      "lastCheckedAt": "2026-12-01T12:06:10.417Z"
     },
     "ean:885981811315": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:16:54.904Z"
+      "lastCheckedAt": "2026-12-01T12:06:04.446Z"
     },
     "ean:198990594286": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:01.607Z"
+      "lastCheckedAt": "2026-12-01T12:06:42.217Z"
     },
     "mpn:lenovo|4z21p71121": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:08.643Z"
+      "lastCheckedAt": "2026-12-01T12:06:13.978Z"
     },
     "ean:889899841723": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:13.628Z"
+      "lastCheckedAt": "2026-12-01T12:06:18.212Z"
     },
     "ean:5711724238826": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:18.081Z"
+      "lastCheckedAt": "2026-12-01T12:06:23.342Z"
     },
     "ean:5099206062887": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:21.857Z"
+      "lastCheckedAt": "2026-12-01T12:06:27.255Z"
     },
     "ean:5099206066694": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:25.224Z"
+      "lastCheckedAt": "2026-12-01T12:06:34.073Z"
     },
     "ean:5099206112506": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:28.839Z"
+      "lastCheckedAt": "2026-12-01T12:06:57.668Z"
     },
     "mpn:logitech|920-011633": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:31.501Z"
+      "lastCheckedAt": "2026-12-01T12:06:45.186Z"
     },
     "mpn:lenovo|4z21s06942": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:36.140Z"
+      "lastCheckedAt": "2026-12-01T12:07:04.943Z"
     },
     "mpn:lenovo|4z71q47765": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:38.904Z"
+      "lastCheckedAt": "2026-12-01T12:06:49.536Z"
     },
     "mpn:lenovo|4z61p50477": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:41.738Z"
+      "lastCheckedAt": "2026-12-01T12:07:08.768Z"
     },
     "ean:199251671128": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:46.510Z"
+      "lastCheckedAt": "2026-12-01T12:07:21.661Z"
     },
     "mpn:logitech|910-005908": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:53.491Z"
+      "lastCheckedAt": "2026-12-01T12:06:53.589Z"
     },
     "ean:826581855927": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:50.742Z"
+      "lastCheckedAt": "2026-12-01T12:07:26.323Z"
     },
     "mpn:hp|al8a4av_47564479_54298898": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:17:59.282Z"
+      "lastCheckedAt": "2026-12-01T12:07:01.434Z"
     },
     "mpn:lenovo|4z11t61122": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:02.928Z"
+      "lastCheckedAt": "2026-12-01T12:07:12.480Z"
     },
     "ean:885981811360": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:11.150Z"
+      "lastCheckedAt": "2026-12-01T12:07:30.711Z"
     },
     "ean:5099206117716": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:07.130Z"
+      "lastCheckedAt": "2026-12-01T12:07:16.544Z"
     },
     "mpn:lenovo|4z21r62663": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:17.600Z"
+      "lastCheckedAt": "2026-12-01T12:07:33.658Z"
     },
     "ean:199764751294": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:14.718Z"
+      "lastCheckedAt": "2026-12-01T12:07:47.191Z"
     },
     "ean:889899841754": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:23.250Z"
+      "lastCheckedAt": "2026-12-01T12:07:37.875Z"
     },
     "ean:885981812930": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:28.090Z"
+      "lastCheckedAt": "2026-12-01T12:07:42.028Z"
     },
     "mpn:lenovo|40cnaaaeww": {
       "status": "not_found",
@@ -14936,39 +14955,39 @@
     },
     "mpn:lenovo|4z11p81504": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:30.859Z"
+      "lastCheckedAt": "2026-12-01T12:08:26.548Z"
     },
     "mpn:lenovo|4z11u11058": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:35.141Z"
+      "lastCheckedAt": "2026-12-01T12:07:51.074Z"
     },
     "ean:199485661193": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:45.080Z"
+      "lastCheckedAt": "2026-12-01T12:07:55.432Z"
     },
     "ean:5099206133525": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:48.869Z"
+      "lastCheckedAt": "2026-12-01T12:08:19.571Z"
     },
     "mpn:hp|523t9ea#uuw": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:52.199Z"
+      "lastCheckedAt": "2026-12-01T12:08:03.718Z"
     },
     "mpn:hp|523u0ea#uuw": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:55.226Z"
+      "lastCheckedAt": "2026-12-01T12:08:08.583Z"
     },
     "ean:5054444674834": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:59.049Z"
+      "lastCheckedAt": "2026-12-01T12:08:13.614Z"
     },
     "ean:885981814125": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:18:39.838Z"
+      "lastCheckedAt": "2026-12-01T12:08:00.001Z"
     },
     "mpn:lenovo|40emtd9052": {
       "status": "not_found",
-      "lastCheckedAt": "2026-11-17T05:19:01.636Z"
+      "lastCheckedAt": "2026-12-01T12:08:23.332Z"
     },
     "mpn:lenovo|4xh1w65148": {
       "status": "matched",
