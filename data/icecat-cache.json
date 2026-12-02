@@ -17647,6 +17647,28 @@
       "specs": {
         "produkttype": "Network Cards"
       }
+    },
+    "ean:198156779861": {
+      "status": "matched",
+      "lastCheckedAt": "2026-12-02T18:19:28.971Z",
+      "name": "Lenovo ThinkVision T32UD-40 Monitor",
+      "specs": {
+        "produkttype": "Computer Monitors",
+        "skjerm": "80 cm (31.5\"), 3840 x 2160 pixels",
+        "farge": "Black"
+      },
+      "nameSource": "icecat"
+    },
+    "ean:198157459489": {
+      "status": "matched",
+      "lastCheckedAt": "2026-12-02T18:19:35.124Z",
+      "name": "Lenovo ThinkVision T24D-4v Monitor",
+      "specs": {
+        "produkttype": "Computer Monitors",
+        "skjerm": "60.5 cm (23.8\"), 1920 x 1080 pixels",
+        "farge": "Black"
+      },
+      "nameSource": "icecat"
     }
   }
 }
