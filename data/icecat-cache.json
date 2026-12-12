@@ -17687,6 +17687,78 @@
         "tastaturoppsett": "Nordisk"
       },
       "nameSource": "icecat"
+    },
+    "ean:828132271675": {
+      "status": "matched",
+      "lastCheckedAt": "2026-12-12T12:22:35.551Z",
+      "name": "Lenovo ThinkPad E16 Gen 4 (Intel) Copilot+ PC — Core Ultra 7 355, 24GB/512GB",
+      "specs": {
+        "produkttype": "Laptop",
+        "prosessor": "Intel Core Ultra 7 355",
+        "minne": "24 GB",
+        "lagring": "512 GB SSD",
+        "grafikk": "Intel® Graphics",
+        "skjerm": "40.6 cm (16\"), 1920 x 1200 pixels",
+        "operativsystem": "Danish, Finnish, Swedish, Norwegian, English",
+        "nettverk": "Wi-Fi 7 (802.11be), Bluetooth 5.4",
+        "farge": "Black",
+        "tastaturoppsett": "Nordisk"
+      },
+      "nameSource": "icecat"
+    },
+    "ean:828132272382": {
+      "status": "matched",
+      "lastCheckedAt": "2026-12-12T12:22:36.291Z",
+      "name": "Lenovo ThinkPad E16 Gen 4 (Intel) Copilot+ PC — Core Ultra 5 325, 24GB/512GB",
+      "specs": {
+        "produkttype": "Laptop",
+        "prosessor": "Intel Core Ultra 5 325",
+        "minne": "24 GB",
+        "lagring": "512 GB SSD",
+        "grafikk": "Intel® Graphics",
+        "skjerm": "40.6 cm (16\"), 1920 x 1200 pixels",
+        "operativsystem": "Danish, Finnish, Swedish, Norwegian, English",
+        "nettverk": "Wi-Fi 7 (802.11be), Bluetooth 5.4",
+        "farge": "Black",
+        "tastaturoppsett": "Nordisk"
+      },
+      "nameSource": "icecat"
+    },
+    "ean:828132278018": {
+      "status": "matched",
+      "lastCheckedAt": "2026-12-12T12:22:38.288Z",
+      "name": "Lenovo ThinkPad E14 Gen 8 (Intel) Copilot+ PC — Core Ultra 7 355, 24GB/512GB",
+      "specs": {
+        "produkttype": "Laptop",
+        "prosessor": "Intel Core Ultra 7 355",
+        "minne": "24 GB",
+        "lagring": "512 GB SSD",
+        "grafikk": "Intel® Graphics",
+        "skjerm": "35.6 cm (14\"), 1920 x 1200 pixels",
+        "operativsystem": "Danish, Finnish, Swedish, Norwegian, English",
+        "nettverk": "Wi-Fi 7 (802.11be), Bluetooth 5.4",
+        "farge": "Black",
+        "tastaturoppsett": "Nordisk"
+      },
+      "nameSource": "icecat"
+    },
+    "ean:828132277578": {
+      "status": "matched",
+      "lastCheckedAt": "2026-12-12T12:22:40.753Z",
+      "name": "Lenovo ThinkPad E14 Gen 8 (Intel) Copilot+ PC — Core Ultra 5 325, 24GB/512GB",
+      "specs": {
+        "produkttype": "Laptop",
+        "prosessor": "Intel Core Ultra 5 325",
+        "minne": "24 GB",
+        "lagring": "512 GB SSD",
+        "grafikk": "Intel® Graphics",
+        "skjerm": "35.6 cm (14\"), 1920 x 1200 pixels",
+        "operativsystem": "Danish, Finnish, Swedish, Norwegian, English",
+        "nettverk": "Wi-Fi 7 (802.11be), Bluetooth 5.4",
+        "farge": "Black",
+        "tastaturoppsett": "Nordisk"
+      },
+      "nameSource": "icecat"
     }
   }
 }
