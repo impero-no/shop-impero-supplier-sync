@@ -17779,6 +17779,35 @@
         "tastaturoppsett": "Nordisk"
       },
       "nameSource": "icecat"
+    },
+    "ean:195892082910": {
+      "status": "matched",
+      "lastCheckedAt": "2026-12-17T03:21:35.592Z",
+      "name": null,
+      "specs": {
+        "produkttype": "Power Adapters & Inverters",
+        "farge": "Black"
+      }
+    },
+    "ean:195892147060": {
+      "status": "matched",
+      "lastCheckedAt": "2026-12-17T03:21:39.496Z",
+      "name": null,
+      "specs": {
+        "produkttype": "Network Cards"
+      }
+    },
+    "ean:195892144168": {
+      "status": "matched",
+      "lastCheckedAt": "2026-12-17T03:21:51.134Z",
+      "name": "Lenovo Multi-Mode Low-Profile 8000 Kablet og trådløst Nordisk",
+      "specs": {
+        "produkttype": "Keyboards",
+        "farge": "Grey",
+        "tastaturoppsett": "Nordisk"
+      },
+      "nameSource": "dustin",
+      "imageUrl": "https://cf-images.dustin.eu/cdn-cgi/image/format=auto,quality=75,width=500,fit=contain/image/d2000010011848126/lenovo-multi-mode-low-profile-8000-kablet-og-trådlst-nordisk.png"
     }
   }
 }
